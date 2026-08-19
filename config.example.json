@@ -1,0 +1,73 @@
+{
+  "_comment": "Fill this in then save the completed copy as 'config.json'. config.json is gitignored so your details stay private.",
+
+  "profileFile": "profile.md",
+  "model": "claude-sonnet-5",
+
+  "targetTitles": [
+    "security analyst",
+    "security engineer",
+    "grc analyst",
+    "compliance analyst",
+    "it operations",
+    "security operations"
+  ],
+
+  "excludeTitles": [
+    "security guard",
+    "security officer",
+    "loss prevention",
+    "armed",
+    "patrol",
+    "director",
+    "vp",
+    "principal"
+  ],
+
+  "searchQueries": [
+    "security analyst San Francisco",
+    "GRC analyst remote",
+    "IT security operations Bay Area"
+  ],
+
+  "location": {
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "us",
+    "remoteOk": true
+  },
+
+  "mustHaves": [
+    "Full-time or contract-to-hire",
+    "Eligible to work from the listed base location or fully remote in the US"
+  ],
+
+  "dealBreakers": [
+    "Requires an active security clearance",
+    "Requires relocation",
+    "Commission-only compensation"
+  ],
+
+  "scoringWeights": {
+    "skillsMatch": 30,
+    "titleMatch": 25,
+    "seniority": 20,
+    "locationFit": 15,
+    "industryFit": 10
+  },
+
+  "scoreThreshold": 60,
+  "generateDocsAbove": 75,
+  "maxJobsToScore": 40,
+
+  "sources": {
+    "remoteok": true,
+    "arbeitnow": true,
+    "jobicy": true,
+    "himalayas": true,
+    "jsearch": false,
+    "indeed12": false
+  },
+
+  "openReportWhenDone": true
+}

@@ -1,0 +1,15 @@
+# Your personal files — never commit these
+config.json
+profile.md
+.env
+.history.json
+reports/
+*.html
+
+# Keep the templates
+!config.example.json
+!profile.example.md
+!.env.example
+
+node_modules/
+.DS_Store
